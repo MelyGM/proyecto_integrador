@@ -1,2 +1,2 @@
-## ROGII - Wellbore Geology Prediction
-# Integrantes: Karol Burrola, Melina González y Anette Cázares
+# ROGII - Wellbore Geology Prediction
+## Integrantes: Karol Burrola, Melina González y Anette Cázares
